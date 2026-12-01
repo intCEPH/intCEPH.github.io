@@ -3,8 +3,8 @@
     "file": "module.esm-CvIi2q49.js",
     "name": "module.esm"
   },
-  "_snap-CKWPkfPg.js": {
-    "file": "snap-CKWPkfPg.js",
+  "_snap-CuYuFWNa.js": {
+    "file": "snap-CuYuFWNa.js",
     "name": "snap",
     "css": [
       "snap-qvkd0SPb.css"
@@ -85,7 +85,7 @@
     "isEntry": true
   },
   "resources/css/carte.css": {
-    "file": "carte-JxRnNeIp.css",
+    "file": "carte-C8uWkfX4.css",
     "name": "carte",
     "names": [
       "carte.css"
@@ -133,13 +133,13 @@
     ]
   },
   "resources/js/admin.js": {
-    "file": "admin-CfocGZn-.js",
+    "file": "admin-DMcCcJzy.js",
     "name": "admin",
     "src": "resources/js/admin.js",
     "isEntry": true,
     "imports": [
       "_module.esm-CvIi2q49.js",
-      "_snap-CKWPkfPg.js"
+      "_snap-CuYuFWNa.js"
     ]
   },
   "resources/js/app.js": {
@@ -152,13 +152,13 @@
     ]
   },
   "resources/js/carte.js": {
-    "file": "carte-BPVjBBFj.js",
+    "file": "carte-CzevDbta.js",
     "name": "carte",
     "src": "resources/js/carte.js",
     "isEntry": true,
     "imports": [
       "_module.esm-CvIi2q49.js",
-      "_snap-CKWPkfPg.js"
+      "_snap-CuYuFWNa.js"
     ]
   }
 }
